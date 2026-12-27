@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+config.json
+memory.json
+photo-cache/
+last-screen.png
+last-*.png
+vosk-model-*/
+*.zip
+.venv/
+venv/
